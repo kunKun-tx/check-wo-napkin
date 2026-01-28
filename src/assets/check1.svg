@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="6in"
+     height="2.75in"
+     viewBox="0 0 6 2.75">
+    <defs>
+        <clipPath id="clipCheck">
+            <rect x="0" y="0" width="6" height="2.75" rx="0.02" ry="0.02"/>
+        </clipPath>
+
+        <pattern id="diagLinesDense" patternUnits="userSpaceOnUse" width="0.10" height="0.10">
+            <path d="M -0.10 0.10 L 0.10 -0.10" stroke="#3a4a8a" stroke-width="0.008" opacity="0.22"/>
+            <path d="M 0 0.10 L 0.20 -0.10" stroke="#3a4a8a" stroke-width="0.008" opacity="0.16"/>
+        </pattern>
+
+        <pattern id="guillocheDense" patternUnits="userSpaceOnUse" width="0.75" height="0.30">
+            <path d="M 0 0.15 C 0.125 0.02, 0.25 0.28, 0.375 0.15 S 0.625 0.28, 0.75 0.15"
+                  fill="none" stroke="#2b6cb0" stroke-width="0.008" opacity="0.20"/>
+            <path d="M 0 0.22 C 0.125 0.08, 0.25 0.36, 0.375 0.22 S 0.625 0.36, 0.75 0.22"
+                  fill="none" stroke="#2b6cb0" stroke-width="0.008" opacity="0.14"/>
+        </pattern>
+
+        <symbol id="securityBgDense" viewBox="0 0 6 2.75">
+            <rect width="6" height="2.75" fill="#BBFACD"/>
+            <rect width="6" height="2.75" fill="url(#diagLinesDense)"/>
+            <rect width="6" height="2.75" fill="url(#guillocheDense)"/>
+            <!-- Removed pantographDense reference because it's not defined -->
+        </symbol>
+    </defs>
+
+    <g clip-path="url(#clipCheck)">
+        <use href="#securityBgDense" width="6" height="2.75"/>
+    </g>
+    <rect x="0.15" y="0.15" width="5.7" height="2.45"
+          fill="#fff" fill-opacity="0.6"/>
+</svg>
