@@ -66,3 +66,6 @@ Finally, to be crystal clear: this is a **proof-of-concept**. I don’t plan to 
 - Responsive and instant preview in the browser
 - Export to PNG at print-friendly pixel dimensions
 
+
+## Ref:
+https://check21.readme.io/docs/micr-line-identification
