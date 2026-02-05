@@ -382,7 +382,7 @@ function drawOverlayInInches(c) {
 	c.fillText(String(els.amountWords.value || ""), L, 1.4);
 	line(c, L, 1.4 + B, 5.1, 1.4 + B);
 	c.font = `bold 0.12px Arial, sans-serif`;
-	c.fillText("DOLLARS", 5.2, 1.45);
+	c.fillText("DOLLARS", 5.15, 1.45);
 
 	c.font = `bold 0.12px Arial, sans-serif`;
 	c.fillText("American First National Bank", L, 1.68);
