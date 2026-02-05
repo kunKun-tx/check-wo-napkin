@@ -353,11 +353,11 @@ function drawOverlayInInches(c) {
 	c.fillText("Pay to the order of", L, 0.9);
 	c.font = `0.16px Arial, sans-serif`;
 	c.fillText(String(els.payee.value || ""), L, 1.1);
-	line(c, L, 1.1 + B, 4, 1.1 + B);
+	line(c, L, 1.1 + B, 4.3, 1.1 + B);
 
-	const amtBoxX = 4.3;
+	const amtBoxX = 4.6;
 	const amtBoxY = 0.85;
-	const amtBoxW = 1.45;
+	const amtBoxW = 1.15;
 	const amtBoxH = 0.3;
 
 	c.save();
@@ -365,21 +365,24 @@ function drawOverlayInInches(c) {
 	c.fillRect(amtBoxX, amtBoxY, amtBoxW, amtBoxH);
 	c.restore();
 
+	c.font = `bold 0.2px Arial, sans-serif`;
+	c.fillText(`$`, amtBoxX - 0.2, amtBoxY + 0.22);
+
 	c.strokeRect(amtBoxX, amtBoxY, amtBoxW, amtBoxH);
-	c.textAlign = "right";
+	c.textAlign = "left";
 	c.font = `bold 0.18px Arial, sans-serif`;
 	c.fillText(
-		`$${formatUSD(els.amountNum.value)}`,
-		amtBoxX + amtBoxW - 0.06,
+		`${formatUSD(els.amountNum.value)}`,
+		amtBoxX + 0.06,
 		amtBoxY + 0.22,
 	);
 
 	c.textAlign = "left";
 	c.font = `0.16px Arial, sans-serif`;
 	c.fillText(String(els.amountWords.value || ""), L, 1.4);
-	line(c, L, 1.4 + B, 5.2, 1.4 + B);
-	c.font = `bold 0.14px Arial, sans-serif`;
-	c.fillText("Dollars", 5.26, 1.45);
+	line(c, L, 1.4 + B, 5.1, 1.4 + B);
+	c.font = `bold 0.12px Arial, sans-serif`;
+	c.fillText("DOLLARS", 5.2, 1.45);
 
 	c.font = `bold 0.12px Arial, sans-serif`;
 	c.fillText("American First National Bank", L, 1.68);
